@@ -1,0 +1,8 @@
+{
+  "name": "موقع الشركة الاحترافي",
+  "description": "تصميم غير تقليدي واحترافي للشركة بدون استخدام بطاقات، مع تركيز على تجربة المستخدم (UX) وواجهة المستخدم (UI).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
